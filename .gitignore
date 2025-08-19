@@ -1,0 +1,68 @@
+### Node / TypeScript
+node_modules/
+dist/
+build/
+tmp/
+*.tsbuildinfo
+
+### Monorepo / Turbo
+.turbo/
+
+### Frameworks
+# Next.js
+.next/
+out/
+# SolidStart / Adapters
+.solid/
+.output/
+# Vercel / Netlify
+.vercel/
+.netlify/
+
+### Bundlers / Caches
+.cache/
+.parcel-cache/
+.vite/
+node_modules/.vite/
+
+### Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+### Testing / Coverage
+coverage/
+.nyc_output/
+cypress/screenshots/
+cypress/videos/
+playwright-report/
+test-results/
+.eslintcache
+.stylelintcache
+
+### Environment files
+.env*
+.envrc
+
+### Editors / OS
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
+Thumbs.db
+
+### Infrastructure
+cdk.out/
+
+### ORMs / DB tooling
+drizzle/
+
+### Lockfiles (intentionally ignored in this repo)
+pnpm-lock.yaml
+package-lock.json
+yarn.lock

@@ -1,0 +1,24 @@
+{
+  "name": "agentic-ecommerce",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": [
+    "apps/*",
+    "packages/*",
+    "infra/*"
+  ],
+  "scripts": {
+    "build": "npm -ws run build",
+    "dev": "npm -w apps/web run dev",
+    "dev:api": "npm -w apps/api run dev",
+    "format": "prettier -w .",
+    "typecheck": "npm -ws run typecheck"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "devDependencies": {
+    "prettier": "^3.3.3"
+  }
+}
+
